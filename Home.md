@@ -12,7 +12,7 @@ This will analyze signboard and give you and information about it.<br>
 * We analyze the text in the signboard
 * Show every store's information which have signboard with AR
 * When you login our app, you can store your favorite store
-* We provide language Korean/English/Japanese/Chinese
+* We provide languages (Korean/English/Japanese/Chinese)
 
 ## Progress
 * Scan signboard
