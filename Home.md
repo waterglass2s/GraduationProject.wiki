@@ -1,6 +1,7 @@
 # 
 
 ## Title
+### **What's in?**
 
 ## Description
 These days, there are many signboards. But we can't get many information just looking at signboard.<br>
@@ -14,15 +15,14 @@ This will analyze signboard and give you and information about it.<br>
 * When you login our app, you can store your favorite store
 * We provide languages (Korean/English/Japanese/Chinese)
 
-## Progress
-* Scan signboard
-* Text-image recognition using OCR and get user location using GPS
-* Recognize shop
-* Get information about it using Google API and Open API
-* View information with ARCore
+## Library used
+
 
 ## Proposal Video
 [![Video Label](http://img.youtube.com/vi/Wc6wamYHGdE/hqdefault.jpg)](https://youtu.be/Wc6wamYHGdE)
+
+## Implementation Video
+[![Video Label](http://img.youtube.com/vi/Wc6wamYHGdE/hqdefault.jpg)](https://youtu.be/bQzz-eHm3aM)
 
 ## Team member information
 * 201734941 조승환(whtmdghkszx@gmail.com)
