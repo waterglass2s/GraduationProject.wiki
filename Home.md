@@ -22,7 +22,7 @@ This will analyze signboard and give you and information about it.<br>
 [![Video Label](http://img.youtube.com/vi/Wc6wamYHGdE/hqdefault.jpg)](https://youtu.be/Wc6wamYHGdE)
 
 ## Implementation Video
-[![Video Label](http://img.youtube.com/vi/bQzz-eHm3aM/hdqefault.jpg)](https://youtu.be/bQzz-eHm3aM)
+[![Video Label](https://img.youtube.com/vi/bQzz-eHm3aM/0.jpg)](https://youtu.be/bQzz-eHm3aM)
 
 ## Team member information
 * 201734941 조승환(whtmdghkszx@gmail.com)
