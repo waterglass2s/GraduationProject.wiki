@@ -14,8 +14,10 @@ This will analyze signboard and give you and information about it.<br>
 * We provide languages (Korean/English/Japanese/Chinese)
 
 ## Library used
-
-
+OCR
+AR
+Google map API
+Firebase
 
 ## Proposal Video
 [![Video Label](http://img.youtube.com/vi/Wc6wamYHGdE/hqdefault.jpg)](https://youtu.be/Wc6wamYHGdE)
