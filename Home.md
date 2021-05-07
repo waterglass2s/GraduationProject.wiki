@@ -1,12 +1,10 @@
-# 
 
-## Title
-### **What's in?**
+# **What's in?**
 
 ## Description
 These days, there are many signboards. But we can't get many information just looking at signboard.<br>
-so what if we can get information more easily?<br><br>
-`Our app will give you a solution!`<br>
+So what if we can get information more easily?<br><br>
+`Our application, What's in? will give you a solution!`<br>
 This will analyze signboard and give you and information about it.<br>
 
 ## Key feature
@@ -16,6 +14,7 @@ This will analyze signboard and give you and information about it.<br>
 * We provide languages (Korean/English/Japanese/Chinese)
 
 ## Library used
+
 
 
 ## Proposal Video
