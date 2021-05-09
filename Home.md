@@ -16,7 +16,7 @@ This will analyze signboard and give you and information about it.<br>
 ## Function - Library Used
 1. [`OCR`](https://github.com/JeongSuKyoung/GraduationProject/wiki/2.-OCR) - Google vision API<br>
 2. [`AR`](https://github.com/JeongSuKyoung/GraduationProject/wiki/3.-ARcore) - ARcore<br>
-3. [`Parse Data`](https://github.com/JeongSuKyoung/GraduationProject/wiki/4.-Parse-data(google-map-API)) - Google map API<br>
+3. [`Parse Data`](https://github.com/JeongSuKyoung/GraduationProject/wiki/4.-Parse-data(google-map-API)) - Google place API<br>
 4. [`Store Data`](https://github.com/JeongSuKyoung/GraduationProject/wiki/5.-Firebase)- Firebase<br>
 --> Want to know how to use our application?
 [Click here!](https://github.com/JeongSuKyoung/GraduationProject/wiki/1.-How-to-use)
