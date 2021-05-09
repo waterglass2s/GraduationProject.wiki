@@ -21,12 +21,6 @@ This will analyze signboard and give you and information about it.<br>
 --> Want to know how to use our application?
 [Click here!](https://github.com/JeongSuKyoung/GraduationProject/wiki/1.-How-to-use)
 
-## Proposal Video
-[![Video Label](http://img.youtube.com/vi/Wc6wamYHGdE/hqdefault.jpg)](https://youtu.be/Wc6wamYHGdE)
-
-## Implementation Video
-[![Video Label](https://img.youtube.com/vi/bQzz-eHm3aM/0.jpg)](https://youtu.be/bQzz-eHm3aM)
-
 ## Team member information
 * 201734941 조승환(whtmdghkszx@gmail.com)
 * 201835468 송명지(qqqgina12@gmail.com)
