@@ -17,7 +17,7 @@ This will analyze signboard and give you and information about it.<br>
 * We analyze the text in the signboard
 * Show every store's information which has signboard with AR
 * When you login our app, you can store your favorite store
-* We provide languages (Korean/English/Japanese/Chinese)
+* We provide English
 
 ## Function - Library Used
 1. [`OCR`](https://github.com/JeongSuKyoung/GraduationProject/wiki/2.-OCR) - Google vision API<br>
