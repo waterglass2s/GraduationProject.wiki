@@ -2,8 +2,8 @@
 # **What's in?**
 
 ## Description
-These days, there are many signboards. But we can't get many information just looking at signboard.<br>
-So what if we can get information more easily?<br><br>
+These days, there are many signboards. But we can't get much information just by looking at signboards.<br>
+So what if we can get information about many places more easily?<br><br>
 `Our application, 'What's in?' will give you a solution!`<br>
 This will analyze signboard and give you and information about it.<br>
 
@@ -15,7 +15,7 @@ This will analyze signboard and give you and information about it.<br>
 
 ## Key feature
 * We analyze the text in the signboard
-* Show every store's information which have signboard with AR
+* Show every store's information which has signboard with AR
 * When you login our app, you can store your favorite store
 * We provide languages (Korean/English/Japanese/Chinese)
 
